@@ -7,14 +7,7 @@ The following fonts are invoked by Metanorma via Fontist, for each of the flavou
 h|Arial                      |      | x  | x    | x   | x    | x   | x  |     | x   |     |    | x   |        | x
 h|Arial Black                |      |    |      |     | x    |     | x  |     |     |     |    |     |        |  
 h|Times New Roman            | x    | x  | x    | x   | x    | x   | x  | x   | x   |     |    |     |        | x
-h|Work Sans                  |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans Black            |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans ExtraBold        |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans ExtraLight       |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans Light            |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans Medium           |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans SemiBold         |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|Work Sans Thin             |      |    |      |     |      |     |    |     |     |     |    |     |        | x
+h|Work Sans family           |      |    |      |     |      |     |    |     |     |     |    |     |        | x
 h|Tahoma                     |      |    |      |     |      |     |    | x   |     |     |    |     |        |
 h|BSI Gesta                  |      |    |      |     |      |     |    | x   |     |     |    |     |        |
 h|Cambria                    | x    |    |      |     | x    |     |    | x   |     |     |    |     |        |
