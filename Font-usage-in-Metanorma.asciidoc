@@ -40,3 +40,5 @@ h|IPAexGothic                |      |    |      |     |      |     |    |     | 
 h|IPAexMincho                |      |    |      |     |      |     |    |     | x   |     |    |     |        |
 h|Overpass                   |      |    |      |     |      | x   |    |     |     |     |    |     |        |
 h|Space Mono                 |      |    |      |     |      | x   |    |     |     |     |    |     |        |
+
+== Math
