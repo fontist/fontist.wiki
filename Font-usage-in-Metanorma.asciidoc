@@ -1,6 +1,5 @@
 The following fonts are invoked by Metanorma via Fontist, for each of the flavours of Metanorma (SDOs) we support:
 
-TODO: split into sans, serif, monospace, math, CJK
 
 |===
 |Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
@@ -16,29 +15,57 @@ h|Work Sans Light            |      |    |      |     |      |     |    |     | 
 h|Work Sans Medium           |      |    |      |     |      |     |    |     |     |     |    |     |        | x
 h|Work Sans SemiBold         |      |    |      |     |      |     |    |     |     |     |    |     |        | x
 h|Work Sans Thin             |      |    |      |     |      |     |    |     |     |     |    |     |        | x
-h|STIX Two Math              |      | x  | x    | x   | x    | x   | x  | x   | x   | x   | x  | x   | x      | x
-h|Source Han Sans            | x    | x  | x    | x   |      | x   | x  | x   |     |     |    | x   |        | x
-h|Source Han Sans Normal     | x    | x  | x    | x   |      | x   | x  | x   |     |     |    | x   |        | x
-h|TeXGyreChorus              |      |    |      |     |      |     |    |     |     |     |    |     |        | x
 h|Tahoma                     |      |    |      |     |      |     |    | x   |     |     |    |     |        |
-h|Courier New                | x    | x  | x    | x   | x    | x   | x  | x   | x   |     |    | x   |        |
 h|BSI Gesta                  |      |    |      |     |      |     |    | x   |     |     |    |     |        |
 h|Cambria                    | x    |    |      |     | x    |     |    | x   |     |     |    |     |        |
-h|Cambria Math               | x    |    |      |     |      |     |    | x   | x   |     |    | x   |        |
 h|Open Sans                  |      |    |      |     |      |     |    | x   |     |     |    |     |        |
 h|Source Sans Pro            |      |    |      |     |      |     |    |     |     |     | x  |     | x      |
 h|Source Sans Pro Light      |      |    |      |     |      |     |    |     |     |     |    | x   |        |
 h|Source Serif Pro           |      |    |      |     |      |     |    |     |     |     | x  | x   | x      |
-h|Source Code Pro            |      |    |      |     |      |     |    |     |     | x   | x  |     | x      |
-h|Source Code Pro Light      |      |    |      |     |      |     |    |     |     |     |    | x   |        |
 h|Lato                       |      |    |      |     |      | x   |    |     |     | x   |    |     |        |
 h|Lato Light                 |      |    |      |     |      | x   |    |     |     |     |    |     |        |
 h|Calibri                    |      |    |      |     | x    |     |    |     |     |     |    | x   |        |
-h|Fira Code                  |      |    |      |     |      | x   |    |     |     |     |    | x   |        |
 h|Inter                      | x    |    |      |     |      |     |    |     |     |     |    |     |        |
-h|IPAexGothic                |      |    |      |     |      |     |    |     | x   |     |    |     |        |
-h|IPAexMincho                |      |    |      |     |      |     |    |     | x   |     |    |     |        |
 h|Overpass                   |      |    |      |     |      | x   |    |     |     |     |    |     |        |
+|===
+
+== Monospace
+
+|===
+|Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
+
+h|Courier New                | x    | x  | x    | x   | x    | x   | x  | x   | x   |     |    | x   |        |
+h|Source Code Pro            |      |    |      |     |      |     |    |     |     | x   | x  |     | x      |
+h|Source Code Pro Light      |      |    |      |     |      |     |    |     |     |     |    | x   |        |
+h|Fira Code                  |      |    |      |     |      | x   |    |     |     |     |    | x   |        |
 h|Space Mono                 |      |    |      |     |      | x   |    |     |     |     |    |     |        |
+|===
+
+== Script
+
+|===
+|Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
+
+h|TeXGyreChorus              |      |    |      |     |      |     |    |     |     |     |    |     |        | x
+|===
+
 
 == Math
+
+|===
+|Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
+
+h|STIX Two Math              |      | x  | x    | x   | x    | x   | x  | x   | x   | x   | x  | x   | x      | x
+h|Cambria Math               | x    |    |      |     |      |     |    | x   | x   |     |    | x   |        |
+|===
+
+== CJK
+
+|===
+|Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
+
+h|Source Han Sans            | x    | x  | x    | x   |      | x   | x  | x   |     |     |    | x   |        | x
+h|Source Han Sans Normal     | x    | x  | x    | x   |      | x   | x  | x   |     |     |    | x   |        | x
+h|IPAexGothic                |      |    |      |     |      |     |    |     | x   |     |    |     |        |
+h|IPAexMincho                |      |    |      |     |      |     |    |     | x   |     |    |     |        |
+|===
