@@ -4,9 +4,9 @@ The following fonts are invoked by Metanorma via Fontist, for each of the flavou
 |===
 |Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
 
-h|Arial                      |      | x  | x    | x   | x    | x   | x  |     | x   |     |    | x   |        | x
+h|Arial                      |      | x  | x    | x   | x    |     | x  |     | x   |     |    | x   |        | x
 h|Arial Black                |      |    |      |     | x    |     | x  |     |     |     |    |     |        |  
-h|Times New Roman            | x    | x  | x    | x   | x    | x   | x  | x   | x   |     |    |     |        | x
+h|Times New Roman            | x    | x  | x    | x   | x    |     | x  | x   | x   |     |    |     |        | x
 h|Work Sans family           |      |    |      |     |      |     |    |     |     |     |    |     |        | x
 h|Tahoma                     |      |    |      |     |      |     |    | x   |     |     |    |     |        |
 h|BSI Gesta                  |      |    |      |     |      |     |    | x   |     |     |    |     |        |
@@ -20,6 +20,8 @@ h|Lato Light                 |      |    |      |     |      | x   |    |     | 
 h|Calibri                    |      |    |      |     | x    |     |    |     |     |     |    | x   |        |
 h|Inter                      | x    |    |      |     |      |     |    |     |     |     |    |     |        |
 h|Overpass                   |      |    |      |     |      | x   |    |     |     |     |    |     |        |
+h|Roboto                     |      |    |      |     |      | x   |    |     |     |     |    |     |        |
+h|EB Garamond                |      |    |      |     |      | x   |    |     |     |     |    |     |        |
 |===
 
 == Monospace
@@ -27,7 +29,8 @@ h|Overpass                   |      |    |      |     |      | x   |    |     | 
 |===
 |Font                        | ISO | IEC | IEEE | ITU | NIST | OGC | UN | BSI | JIS | CSA | CC | IHO | Ribose | BIPM
 
-h|Courier New                | x    | x  | x    | x   | x    | x   | x  | x   | x   |     |    | x   |        |
+h|Courier New                | x    | x  | x    | x   | x    |     | x  | x   | x   |     |    | x   |        |
+h|Courier Prime              |      |    |      |     |      | x   |    |     |     |     |    |     |        |
 h|Source Code Pro            |      |    |      |     |      |     |    |     |     | x   | x  |     | x      |
 h|Source Code Pro Light      |      |    |      |     |      |     |    |     |     |     |    | x   |        |
 h|Fira Code                  |      |    |      |     |      | x   |    |     |     |     |    | x   |        |
